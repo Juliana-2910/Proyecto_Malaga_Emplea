@@ -1,7 +1,7 @@
 
 @extends('layouts.app')
 
-@section('title', 'Editar hoja de vida')
+@section('title', 'Editar Hoja de vida')
 
 @section('page-title', 'Panel Administrativo')
 
@@ -9,7 +9,7 @@
 
 <div class="min-h-screen py-8">
 
-    <div class="mx-auto max-w-4xl px-6">
+    <div class="mx-auto max-w-5xl px-6">
 
         {{-- Encabezado --}}
         <div class="mb-6">

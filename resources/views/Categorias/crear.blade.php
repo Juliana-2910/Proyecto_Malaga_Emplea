@@ -1,9 +1,9 @@
 
 @extends('layouts.app')
 
-@section('title')
-    Crear categoría
-@endsection
+@section('title', 'Crear Categoria')
+
+@section('page-title', 'Panel Administrativo')
 
 @section('content')
 

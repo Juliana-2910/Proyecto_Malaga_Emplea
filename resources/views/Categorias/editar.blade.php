@@ -1,9 +1,9 @@
 
 @extends('layouts.app')
 
-@section('title')
-    Editar categoría
-@endsection
+@section('title', 'Editar Categoria')
+
+@section('page-title', 'Panel Administrativo')
 
 @section('content')
 
@@ -72,7 +72,7 @@
                         type="submit"
                         class="rounded-lg bg-[#4DB6E8] px-5 py-2.5 text-sm font-medium text-white transition hover:bg-[#333333]"
                     >
-                        Actualizar 
+                        Actualizar
                     </button>
 
                 </div>

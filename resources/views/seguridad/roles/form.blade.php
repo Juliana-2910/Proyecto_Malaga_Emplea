@@ -1,9 +1,9 @@
 @extends('seguridad.layout')
 
-@section('title', $rol ? 'Editar rol' : 'Nuevo rol')
+@section('title','Panel Administrativo')
 
 @section('content')
-<h1 class="text-xl font-semibold">{{ $rol ? 'Editar rol: ' . $rol->name : 'Nuevo rol' }}</h1>
+<h1 class="text-xl font-semibold">{{ $rol ? 'Editar Rol: ' . $rol->name : 'Nuevo Rol' }}</h1>
 
 @include('seguridad._errores')
 

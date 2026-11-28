@@ -1,15 +1,15 @@
 
 @extends('layouts.app')
 
-@section('title')
-    Crear Oferta Servicio
-@endsection
+@section('title', 'Crear Oferta Servicio')
+
+@section('page-title', 'Panel Administrativo')
 
 @section('content')
 
 <div class="min-h-screen py-10">
 
-<div class="mx-auto max-w-3xl px-6">
+<div class="mx-auto max-w-5xl px-6">
 
     {{-- Encabezado --}}
     <div class="mb-8">

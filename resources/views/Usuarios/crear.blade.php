@@ -1,7 +1,7 @@
 
 @extends('layouts.app')
 
-@section('title', 'Crear usuario')
+@section('title', 'Crear Usuario')
 
 @section('page-title', 'Panel Administrativo')
 
