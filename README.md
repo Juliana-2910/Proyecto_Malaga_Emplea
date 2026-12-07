@@ -6,8 +6,8 @@
 <h1 align="center">Málaga Emplea</h1>
 
 <p align="center">
-  <strong>Oportunidades locales para trabajar, contratar y ofrecer servicios.</strong><br>
-  Una plataforma que acerca a las personas y a quienes necesitan su talento en Málaga y García Rovira.
+  <strong>Conectando talento y oportunidades en nuestra región.</strong><br>
+  Una plataforma web para la publicación, consulta y gestión de ofertas laborales, postulaciones y procesos de contratación.
 </p>
 
 <p align="center">
@@ -101,7 +101,7 @@ Las entidades principales incluyen usuarios, empresas, ofertas, postulaciones, h
 
 ## Roles, autenticación y permisos
 
-El sistema contempla los roles **usuario**, **empresa** y **administrador**. Las cuentas personales y de empresa se autentican mediante guards separados (`web` y `empresa`). El acceso requiere una cuenta activa.
+El sistema contempla los roles **persona natural**, **empresa** y **administrador**. Las cuentas personales y de empresa se autentican mediante guards separados (`web` y `empresa`). El acceso requiere una cuenta activa.
 
 Los permisos se asignan por módulo y acción, y se comprueban mediante middleware y las políticas de autorización de Laravel. La configuración incluye administración de roles y permisos; las capacidades de empresa pueden ajustarse desde la gestión de seguridad.
 
@@ -202,19 +202,19 @@ php artisan test
 
 ### Documentación técnica
 
-[Documentación técnica de Málaga Emplea](documentacion/Documentacion%20Final%20Malaga%20Emplea.pdf) — Documento del proyecto que reúne el planteamiento del problema, objetivos, marcos de referencia y fases de desarrollo.
+[Documentación técnica de Málaga Emplea](https://raw.githubusercontent.com/Juliana-2910/Proyecto_Malaga_Emplea/Desarrollo/documentacion/Documentacion%20Final%20Malaga%20Emplea.pdf) — Documento del proyecto que reúne el planteamiento del problema, objetivos, marcos de referencia y fases de desarrollo.
 
 ### Manual de usuario
 
-[Manual de usuario de Málaga Emplea](documentacion/Manual%20de%20Usuario%20Malaga%20Emplea.pdf) — Guía paso a paso para el uso de la plataforma por personas naturales, empresas y administradores.
-## Recursos gráficos
+[Manual de usuario de Málaga Emplea](https://raw.githubusercontent.com/Juliana-2910/Proyecto_Malaga_Emplea/Desarrollo/documentacion/Manual%20de%20Usuario%20Malaga%20Emplea.pdf) — Guía paso a paso para el uso de la plataforma por personas naturales, empresas y administradores.
+## Recursos gráficos 
 
 El repositorio incluye el logo y fondos de marca en `public/images/`. El logo de la portada se referencia con una ruta relativa al repositorio para que GitHub pueda mostrarlo. No se encontraron capturas de pantallas de la aplicación adecuadas para documentar aquí.
 
 ## Equipo de desarrollo
 
-- **Edison Ruiz**
-- **Juliana Alvarez**
+- **Edison Ruiz (yamid2918@gmail.com)**
+- **Juliana Alvarez (juliana.loal29@gmail.com)**
 
 Málaga Emplea es una iniciativa desarrollada por sus autores como proyecto formativo ADSO.
 

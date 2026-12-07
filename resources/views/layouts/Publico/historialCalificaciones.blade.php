@@ -38,10 +38,10 @@
                 <span class="inline-flex items-center gap-1.5 rounded-full bg-[#EAF6FD] px-3.5 py-1.5 text-sm font-extrabold text-marca-texto">
                     @if ($esEmpresa)
                         <svg class="size-4" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21"/></svg>
-                        Publicador
+                        Empresa
                     @else
                         <svg class="size-4" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.1a7.5 7.5 0 0115 0"/></svg>
-                        Usuario
+                        Persona Natural
                     @endif
                 </span>
                 <p class="text-sm text-slate-600 sm:text-[15px]">Aquí puedes consultar las opiniones recibidas.</p>
@@ -91,14 +91,14 @@
                                 <svg class="size-6 md:size-8" fill="none" viewBox="0 0 24 24" stroke-width="1.7" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.1a7.5 7.5 0 0115 0"/></svg>
                             @endif
                         </span>
-                        <span class="rounded-full bg-white px-3 py-0.5 text-[13px] font-extrabold text-marca-texto">{{ $esPublicador ? 'Publicador' : 'Usuario' }}</span>
+                        <span class="rounded-full bg-white px-3 py-0.5 text-center text-[13px] font-extrabold text-marca-texto">{{ $esPublicador ? 'Publicador Oferta' : 'Persona contratada' }}</span>
                     </div>
 
                     {{-- B. Contratación: oferta y quién calificó --}}
                     <div class="flex min-w-0 flex-col justify-center gap-1 border-t border-slate-200 px-5 py-4 md:border-l md:border-t-0">
                         <h4 class="break-words text-[17px] font-extrabold leading-snug text-noche">{{ $tituloOferta }}</h4>
                         <span class="text-sm text-slate-600">
-                            {{ $esPublicador ? 'Publicado por:' : 'Calificado por:' }}
+                            {{ $esPublicador ? 'Calificado por:' : 'Calificado por:' }}
                             <strong class="font-extrabold text-marca-texto">{{ $calificacion->nombreCalificador ?: 'Cuenta relacionada' }}</strong>
                         </span>
                     </div>
@@ -113,7 +113,7 @@
                             <svg class="size-[18px] shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="1.7" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
                             {{ $fecha }}
                             @if ($calificacion->urlPostulacion)
-                            <span class="text-xs font-extrabold text-marca-texto">Ver postulación →</span>
+                            <span class="shrink-0 whitespace-nowrap text-xs font-extrabold text-marca-texto">Ver postulación →</span>
                         @endif
                         </span>
 

@@ -2,7 +2,7 @@
 <div id="modal-oferta" hidden
     style="display:none;position:fixed;top:0;right:0;bottom:0;left:0;z-index:50;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;background:rgba(18,48,63,0.6)">
     <div role="dialog" aria-modal="true" aria-labelledby="modal-titulo"
-        style="width:100%;max-width:700px;max-height:100%;display:flex;flex-direction:column;overflow:hidden;border-radius:20px;background:#FFFFFF;box-shadow:0 24px 64px rgba(18,48,63,0.35);font-family:inherit">
+        style="width:100%;max-width:750px;max-height:100%;display:flex;flex-direction:column;overflow:hidden;border-radius:20px;background:#FFFFFF;box-shadow:0 24px 64px rgba(18,48,63,0.35);font-family:inherit">
 
         {{-- Encabezado --}}
         <div id="mu-header" style="display:flex;flex:0 0 auto;flex-wrap:wrap;align-items:flex-start;gap:16px;padding:28px clamp(16px, 5vw, 28px) 20px;border-bottom:1px solid #E3E8EF">
